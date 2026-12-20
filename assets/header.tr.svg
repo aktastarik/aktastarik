@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-labelledby="title">
+  <title id="title">Tarık Aktaş — Sesli yapay zekâ / MCP / Açık kaynak</title>
+  <rect width="1000" height="140" rx="7" fill="#08080a"/>
+  <text x="34" y="65" font-family="DejaVu Sans, sans-serif" font-size="42" font-weight="700" fill="#f6f6f6">Tarık Aktaş</text>
+  <text x="36" y="107" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#b5b5bb">Sesli yapay zekâ / MCP / Açık kaynak</text>
+  <g transform="translate(885 70)" stroke="#fff" stroke-width="1" fill="none">
+    <ellipse rx="60" ry="22" transform="rotate(-78)" opacity="0.260"/>
+    <ellipse rx="60" ry="22" transform="rotate(-74)" opacity="0.282"/>
+    <ellipse rx="60" ry="22" transform="rotate(-70)" opacity="0.304"/>
+    <ellipse rx="60" ry="22" transform="rotate(-66)" opacity="0.326"/>
+    <ellipse rx="60" ry="22" transform="rotate(-62)" opacity="0.348"/>
+    <ellipse rx="60" ry="22" transform="rotate(-58)" opacity="0.370"/>
+    <ellipse rx="60" ry="22" transform="rotate(-54)" opacity="0.392"/>
+    <ellipse rx="60" ry="22" transform="rotate(-50)" opacity="0.414"/>
+    <ellipse rx="60" ry="22" transform="rotate(-46)" opacity="0.436"/>
+    <ellipse rx="60" ry="22" transform="rotate(-42)" opacity="0.458"/>
+    <ellipse rx="60" ry="22" transform="rotate(-38)" opacity="0.480"/>
+    <ellipse rx="60" ry="22" transform="rotate(-34)" opacity="0.502"/>
+    <ellipse rx="60" ry="22" transform="rotate(-30)" opacity="0.524"/>
+    <ellipse rx="60" ry="22" transform="rotate(-26)" opacity="0.546"/>
+    <ellipse rx="60" ry="22" transform="rotate(-22)" opacity="0.568"/>
+    <ellipse rx="60" ry="22" transform="rotate(-18)" opacity="0.590"/>
+    <ellipse rx="60" ry="22" transform="rotate(-14)" opacity="0.612"/>
+    <ellipse rx="60" ry="22" transform="rotate(-10)" opacity="0.634"/>
+    <ellipse rx="60" ry="22" transform="rotate(-6)" opacity="0.656"/>
+    <ellipse rx="60" ry="22" transform="rotate(-2)" opacity="0.678"/>
+    <ellipse rx="60" ry="22" transform="rotate(2)" opacity="0.700"/>
+    <ellipse rx="60" ry="22" transform="rotate(6)" opacity="0.722"/>
+    <ellipse rx="60" ry="22" transform="rotate(10)" opacity="0.744"/>
+    <ellipse rx="60" ry="22" transform="rotate(14)" opacity="0.766"/>
+    <ellipse rx="60" ry="22" transform="rotate(18)" opacity="0.788"/>
+    <ellipse rx="60" ry="22" transform="rotate(22)" opacity="0.810"/>
+    <ellipse rx="60" ry="22" transform="rotate(26)" opacity="0.832"/>
+    <ellipse rx="60" ry="22" transform="rotate(30)" opacity="0.854"/>
+    <ellipse rx="60" ry="22" transform="rotate(34)" opacity="0.876"/>
+    <ellipse rx="60" ry="22" transform="rotate(38)" opacity="0.898"/>
+    <ellipse rx="60" ry="22" transform="rotate(42)" opacity="0.920"/>
+    <ellipse rx="60" ry="22" transform="rotate(46)" opacity="0.942"/>
+  </g>
+</svg>

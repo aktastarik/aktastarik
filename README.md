@@ -1,21 +1,13 @@
-<img src="./assets/header.svg" width="100%" alt="Tarık Aktaş">
+<img src="./assets/header.svg" width="100%" alt="Tarık Aktaş — Voice AI / MCP / Open source">
 
-[Portfolio ↗](https://aktastarik.github.io/) · [X ↗](https://x.com/kiratsatka)
+**English** / [Türkçe](https://github.com/aktastarik/aktastarik/blob/main/README.tr.md) · [Portfolio ↗](https://aktastarik.github.io/) · [X ↗](https://x.com/kiratsatka)
 
-I work on real-time voice AI, MCP integrations and tools for movie fans.
+## My project
 
-## My work
+[Trakt → Letterboxd](https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti) · An early Python prototype for transferring movie ratings from Trakt to Letterboxd.
 
-### [Trakt → Letterboxd](https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti)
+## Turkish translations for other projects
 
-**Python · Early prototype**
+My merged pull requests
 
-I’m exploring how to transfer movie ratings from Trakt to Letterboxd.
-
-## Contributions to other projects
-
-I contributed Turkish translations to these projects. Each link opens the merged pull request.
-
-- **FreshRSS / Extensions** · [Extension translations #615](https://github.com/FreshRSS/Extensions/pull/615)
-- **h44z / wg-portal** · [WG Portal translation #801](https://github.com/h44z/wg-portal/pull/801)
-- **CDrummond / lms-material** · [Material Skin translation #1355](https://github.com/CDrummond/lms-material/pull/1355)
+[FreshRSS/Extensions #615](https://github.com/FreshRSS/Extensions/pull/615) · [h44z/wg-portal #801](https://github.com/h44z/wg-portal/pull/801) · [CDrummond/lms-material #1355](https://github.com/CDrummond/lms-material/pull/1355)

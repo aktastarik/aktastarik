@@ -2,7 +2,11 @@
 
 **English** / [Türkçe](https://github.com/aktastarik/aktastarik/blob/main/README.tr.md) · [Portfolio ↗](https://aktastarik.github.io/) · [X ↗](https://x.com/kiratsatka)
 
-## My project
+## My projects
+
+**Grok Voice MCP Studio** · [Live demo](https://aktastarik.github.io/grok-voice-mcp-studio/) · [Source](https://github.com/aktastarik/grok-voice-mcp-studio)
+
+Design, validate, and simulate workflows for Grok Voice 3.0 Realtime and Remote MCP, then export code. No sign-in required.
 
 [Trakt → Letterboxd](https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti) · An early Python prototype for transferring movie ratings from Trakt to Letterboxd.
 

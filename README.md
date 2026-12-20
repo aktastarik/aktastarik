@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://aktastarik.github.io/grok-voice-mcp-studio/"><img src="https://img.shields.io/badge/Live_Demo-Grok_Voice_MCP_Studio-22d3ee?style=flat-square&logo=googlechrome&logoColor=09090b" alt="Live Demo" /></a>
-  <a href="https://github.com/aktastarik?tab=repositories"><img src="https://img.shields.io/badge/Focus-Realtime_Voice_%26_MCP-3b82f6?style=flat-square" alt="Focus" /></a>
+  <a href="https://aktastarik.github.io/"><img src="https://img.shields.io/badge/Portfolio-aktastarik.github.io-22d3ee?style=flat-square&logo=githubpages&logoColor=09090b" alt="Portfolio" /></a>
+  <a href="https://x.com/kiratsatka"><img src="https://img.shields.io/badge/X-@kiratsatka-18181b?style=flat-square&logo=x&logoColor=white" alt="X @kiratsatka" /></a>
+  <a href="https://aktastarik.github.io/grok-voice-mcp-studio/"><img src="https://img.shields.io/badge/Live_Demo-Grok_Voice_MCP_Studio-3b82f6?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
   <a href="https://github.com/pulls?q=is%3Apr+author%3Aaktastarik+is%3Amerged"><img src="https://img.shields.io/badge/Open_Source-Active_Contributor-10b981?style=flat-square&logo=github&logoColor=white" alt="Open Source Contributor" /></a>
 </p>
 

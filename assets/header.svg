@@ -1,40 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-labelledby="title">
-  <title id="title">Tarık Aktaş — Open source / Developer tools / MCP</title>
-  <rect width="1000" height="140" rx="7" fill="#08080a"/>
-  <text x="34" y="65" font-family="DejaVu Sans, sans-serif" font-size="42" font-weight="700" fill="#f6f6f6">Tarık Aktaş</text>
-  <text x="36" y="107" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#b5b5bb">Open source / Developer tools / MCP</text>
-  <g transform="translate(885 70)" stroke="#fff" stroke-width="1" fill="none">
-    <ellipse rx="60" ry="22" transform="rotate(-78)" opacity="0.260"/>
-    <ellipse rx="60" ry="22" transform="rotate(-74)" opacity="0.282"/>
-    <ellipse rx="60" ry="22" transform="rotate(-70)" opacity="0.304"/>
-    <ellipse rx="60" ry="22" transform="rotate(-66)" opacity="0.326"/>
-    <ellipse rx="60" ry="22" transform="rotate(-62)" opacity="0.348"/>
-    <ellipse rx="60" ry="22" transform="rotate(-58)" opacity="0.370"/>
-    <ellipse rx="60" ry="22" transform="rotate(-54)" opacity="0.392"/>
-    <ellipse rx="60" ry="22" transform="rotate(-50)" opacity="0.414"/>
-    <ellipse rx="60" ry="22" transform="rotate(-46)" opacity="0.436"/>
-    <ellipse rx="60" ry="22" transform="rotate(-42)" opacity="0.458"/>
-    <ellipse rx="60" ry="22" transform="rotate(-38)" opacity="0.480"/>
-    <ellipse rx="60" ry="22" transform="rotate(-34)" opacity="0.502"/>
-    <ellipse rx="60" ry="22" transform="rotate(-30)" opacity="0.524"/>
-    <ellipse rx="60" ry="22" transform="rotate(-26)" opacity="0.546"/>
-    <ellipse rx="60" ry="22" transform="rotate(-22)" opacity="0.568"/>
-    <ellipse rx="60" ry="22" transform="rotate(-18)" opacity="0.590"/>
-    <ellipse rx="60" ry="22" transform="rotate(-14)" opacity="0.612"/>
-    <ellipse rx="60" ry="22" transform="rotate(-10)" opacity="0.634"/>
-    <ellipse rx="60" ry="22" transform="rotate(-6)" opacity="0.656"/>
-    <ellipse rx="60" ry="22" transform="rotate(-2)" opacity="0.678"/>
-    <ellipse rx="60" ry="22" transform="rotate(2)" opacity="0.700"/>
-    <ellipse rx="60" ry="22" transform="rotate(6)" opacity="0.722"/>
-    <ellipse rx="60" ry="22" transform="rotate(10)" opacity="0.744"/>
-    <ellipse rx="60" ry="22" transform="rotate(14)" opacity="0.766"/>
-    <ellipse rx="60" ry="22" transform="rotate(18)" opacity="0.788"/>
-    <ellipse rx="60" ry="22" transform="rotate(22)" opacity="0.810"/>
-    <ellipse rx="60" ry="22" transform="rotate(26)" opacity="0.832"/>
-    <ellipse rx="60" ry="22" transform="rotate(30)" opacity="0.854"/>
-    <ellipse rx="60" ry="22" transform="rotate(34)" opacity="0.876"/>
-    <ellipse rx="60" ry="22" transform="rotate(38)" opacity="0.898"/>
-    <ellipse rx="60" ry="22" transform="rotate(42)" opacity="0.920"/>
-    <ellipse rx="60" ry="22" transform="rotate(46)" opacity="0.942"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-labelledby="title">
+  <title id="title">Tarık Aktaş — Open Source · Developer Tools · MCP</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="55%" stop-color="#0e1621"/>
+      <stop offset="100%" stop-color="#0b141a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.1"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="200" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="200" rx="14" fill="url(#dots)"/>
+  <rect width="1000" height="200" rx="14" fill="url(#glow1)"/>
+  <rect width="1000" height="200" rx="14" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="198.5" rx="13.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="24" y="0" width="240" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+
+  <!-- Status pill -->
+  <rect x="38" y="28" width="222" height="26" rx="13" fill="#0f2922" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="54" cy="41" r="4" fill="#34d399"/>
+  <text x="66" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6ee7b7" letter-spacing="0.6">OPEN SOURCE · BURSA, TR</text>
+
+  <!-- Main identity -->
+  <text x="38" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="700" fill="#f8fafc" letter-spacing="-0.8">Tarık Aktaş</text>
+  <text x="39" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94a3b8">Developer Tools · Orca Plugins · MCP · Turkish i18n</text>
+
+  <!-- Compact bottom stats -->
+  <rect x="38" y="154" width="160" height="24" rx="6" fill="#131c28" stroke="#1e293b" stroke-width="1"/>
+  <text x="50" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#cbd5e1">★ 29 Merged PRs</text>
+
+  <rect x="208" y="154" width="182" height="24" rx="6" fill="#131c28" stroke="#1e293b" stroke-width="1"/>
+  <text x="220" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#cbd5e1">◆ Orca &amp; FastMCP</text>
+
+  <!-- Right-side terminal / device card artwork -->
+  <g transform="translate(690 26)">
+    <rect width="272" height="148" rx="12" fill="#0d131c" stroke="#243247" stroke-width="1.2"/>
+    <rect width="272" height="28" rx="12" fill="#131c29"/>
+    <rect y="16" width="272" height="12" fill="#131c29"/>
+    <line x1="0" y1="28" x2="272" y2="28" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#334155"/>
+    <circle cx="30" cy="14" r="4" fill="#334155"/>
+    <circle cx="44" cy="14" r="4" fill="#34d399"/>
+    <text x="64" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">aktastarik@github ~</text>
+
+    <text x="16" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399">$</text>
+    <text x="29" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e2e8f0">whoami --focus</text>
+    <text x="16" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#38bdf8">› orca-plugins &amp; mcp</text>
+    <text x="16" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#6ee7b7">› bug-fixes &amp; devtools</text>
+    <text x="16" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#cbd5e1">› tr-TR localizations</text>
+    <rect x="16" y="128" width="8" height="11" rx="1.5" fill="#34d399" opacity="0.85"/>
   </g>
 </svg>

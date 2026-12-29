@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-labelledby="title">
-  <title id="title">Tarık Aktaş — Voice AI / MCP / Open source</title>
+  <title id="title">Tarık Aktaş — Open source / Developer tools / MCP</title>
   <rect width="1000" height="140" rx="7" fill="#08080a"/>
   <text x="34" y="65" font-family="DejaVu Sans, sans-serif" font-size="42" font-weight="700" fill="#f6f6f6">Tarık Aktaş</text>
-  <text x="36" y="107" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#b5b5bb">Voice AI / MCP / Open source</text>
+  <text x="36" y="107" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#b5b5bb">Open source / Developer tools / MCP</text>
   <g transform="translate(885 70)" stroke="#fff" stroke-width="1" fill="none">
     <ellipse rx="60" ry="22" transform="rotate(-78)" opacity="0.260"/>
     <ellipse rx="60" ry="22" transform="rotate(-74)" opacity="0.282"/>

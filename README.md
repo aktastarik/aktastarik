@@ -14,7 +14,7 @@
 | Reel | Stack | Synopsis | Links |
 | :--- | :--- | :--- | :--- |
 | **Tinydroid Orca** | `TypeScript` `FastMCP` `ADB` | Live interactive Android device preview inside Orca with a FastMCP server for UI automation, screenshots, and ADB control. | [Source](https://github.com/aktastarik/tinydroid-orca) · [Orca Plugin](https://orca.dev/plugins/aktastarik/tinydroid-orca) |
-| **Trakt → Letterboxd** | `Python` `Cinema` `CSV` | Early CLI script for exporting Trakt.tv movie history, ratings, and watchlists into Letterboxd format. | [Source](https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti) |
+| **Trakt → Letterboxd** | `Python` `Trakt API v2` `CLI` | Full-featured v2.0 migrator for Trakt.tv history, rewatches, Rating10, watchlists, and lists to Letterboxd CSVs (OAuth Device Flow + offline GDPR ZIP export). | [Source](https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti) |
 
 ---
 

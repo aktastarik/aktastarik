@@ -14,7 +14,7 @@
 | Proje | Teknoloji | Özet | Bağlantılar |
 | :--- | :--- | :--- | :--- |
 | **Tinydroid Orca** | `TypeScript` `FastMCP` `ADB` | Orca yan panelinde canlı ve etkileşimli Android önizlemesi; UI otomasyonu, ekran görüntüsü ve ADB kontrolü için FastMCP sunucusu. | [Kaynak](https://github.com/aktastarik/tinydroid-orca) · [Orca Eklentisi](https://orca.dev/plugins/aktastarik/tinydroid-orca) |
-| **Trakt → Letterboxd** | `Python` `Sinema` `CSV` | Trakt.tv film geçmişi, puanları ve listelerini Letterboxd formatına aktaran erken aşama Python CLI prototipi. | [Kaynak](https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti) |
+| **Trakt → Letterboxd** | `Python` `Trakt API v2` `CLI` | Trakt.tv film geçmişi, tekrar izlemeler, Rating10, izleme listesi ve özel listeleri Letterboxd CSV’lerine aktaran v2.0 CLI aracı (OAuth Device Flow + çevrimdışı GDPR ZIP). | [Kaynak](https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti) |
 
 ---
 

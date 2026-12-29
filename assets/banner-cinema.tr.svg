@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title">
+  <title id="title">Tarık Aktaş — i like movies · Açık Kaynak &amp; Geliştirici Araçları</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#111014"/>
+      <stop offset="100%" stop-color="#0c0a09"/>
+    </linearGradient>
+    <radialGradient id="projBeam" cx="18%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="codeGlow" cx="84%" cy="76%" r="48%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="clapperStripes" width="24" height="16" patternUnits="userSpaceOnUse" patternTransform="skewX(-28)">
+      <rect width="12" height="16" fill="#f59e0b"/>
+      <rect x="12" width="12" height="16" fill="#18181b"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="210" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="210" rx="14" fill="url(#projBeam)"/>
+  <rect width="1000" height="210" rx="14" fill="url(#codeGlow)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="208.5" rx="13.25" fill="none" stroke="#27272a" stroke-width="1.5"/>
+
+  <line x1="16" y1="22" x2="984" y2="22" stroke="#27272a" stroke-width="1"/>
+  <line x1="16" y1="188" x2="984" y2="188" stroke="#27272a" stroke-width="1"/>
+  <rect x="24" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="52" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="80" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="108" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="136" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="164" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="192" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="220" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="248" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="276" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="304" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="332" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="360" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="388" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="416" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="444" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="472" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="500" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="528" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="556" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="584" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="612" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="640" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="668" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="696" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="724" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="752" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="780" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="808" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="836" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="864" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="892" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="920" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="948" y="8" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/>
+  <rect x="24" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="52" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="80" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="108" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="136" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="164" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="192" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="220" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="248" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="276" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="304" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="332" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="360" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="388" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="416" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="444" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="472" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="500" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="528" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="556" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="584" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="612" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="640" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="668" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="696" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="724" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="752" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="780" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="808" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="836" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="864" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="892" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="920" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/><rect x="948" y="195" width="12" height="7" rx="2" fill="#18181b" stroke="#27272a" stroke-width="0.8"/>
+
+  <rect x="38" y="38" width="234" height="24" rx="12" fill="#231909" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="53" cy="50" r="3.8" fill="#ef4444"/>
+  <text x="64" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#fbbf24" letter-spacing="0.8">KAYIT ● 24FPS · BURSA, TR</text>
+
+  <text x="38" y="114" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" fill="#fafaf9" letter-spacing="-0.8">Tarık Aktaş</text>
+  <text x="39" y="142" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#fbbf24">“i like movies” — açık kaynak geliştirici araçları yaparım.</text>
+  <text x="39" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa">Orca Eklentileri · MCP · Kod Katkıları · 29 Birleşen PR</text>
+
+  <g transform="translate(658 34)">
+    <rect width="304" height="142" rx="10" fill="#101114" stroke="#3f3f46" stroke-width="1.2"/>
+    <clipPath id="clapClip">
+      <rect width="304" height="20" rx="10"/>
+      <rect y="10" width="304" height="10"/>
+    </clipPath>
+    <rect width="304" height="20" fill="url(#clapperStripes)" clip-path="url(#clapClip)"/>
+    <line x1="0" y1="20" x2="304" y2="20" stroke="#27272a" stroke-width="1"/>
+
+    <text x="14" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717a">SCENE 01  ·  TAKE 29  ·  24FPS</text>
+    <circle cx="286" cy="33" r="3.5" fill="#34d399"/>
+    <line x1="12" y1="45" x2="292" y2="45" stroke="#27272a" stroke-width="1"/>
+
+    <text x="14" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f59e0b">$</text>
+    <text x="27" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f4f4f5">cat profile.reel</text>
+    <text x="14" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#34d399">› bio:     "i like movies"</text>
+    <text x="14" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#fbbf24">› projeler: Tinydroid Orca · MCP</text>
+    <text x="14" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#a1a1aa">› jenerik: 29 birleşen PR · tr-TR</text>
+  </g>
+</svg>

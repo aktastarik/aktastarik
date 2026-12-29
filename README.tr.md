@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/header.tr.svg?v=3" width="100%" alt="Tarık Aktaş — i like movies · Açık Kaynak & Geliştirici Araçları">
+  <img src="./assets/banner-cinema.tr.svg" width="100%" alt="Tarık Aktaş — i like movies · Açık Kaynak & Geliştirici Araçları">
 </p>
 
 <p align="center">
-  <a href="https://aktastarik.github.io/"><img src="https://img.shields.io/badge/Portföy-aktastarik.github.io-f59e0b?style=for-the-badge&logo=vercel&logoColor=09090b&labelColor=18181b" alt="Portföy"></a>
-  <a href="https://x.com/kiratsatka"><img src="https://img.shields.io/badge/X-@kiratsatka-e4e4e7?style=for-the-badge&logo=x&logoColor=09090b&labelColor=18181b" alt="X"></a>
-  <a href="https://github.com/search?q=type%3Apr+author%3Aaktastarik+is%3Amerged+is%3Apublic+-user%3Aaktastarik&type=pullrequests"><img src="https://img.shields.io/badge/Birleşen_PR-29-34d399?style=for-the-badge&logo=github&logoColor=09090b&labelColor=18181b" alt="29 Birleşen PR"></a>
+  <a href="https://aktastarik.github.io/"><img src="https://img.shields.io/badge/Portföy-aktastarik.github.io-f59e0b?style=for-the-badge&logo=githubpages&logoColor=fbbf24&labelColor=18181b" alt="Portföy"></a>
+  <a href="https://x.com/kiratsatka"><img src="https://img.shields.io/badge/X-@kiratsatka-e4e4e7?style=for-the-badge&logo=x&logoColor=ffffff&labelColor=18181b" alt="X"></a>
+  <a href="https://github.com/search?q=type%3Apr+author%3Aaktastarik+is%3Amerged+is%3Apublic+-user%3Aaktastarik&type=pullrequests"><img src="https://img.shields.io/badge/Birleşen_PR-29-10b981?style=for-the-badge&logo=github&logoColor=34d399&labelColor=18181b" alt="29 Birleşen PR"></a>
   <a href="https://github.com/aktastarik/aktastarik/blob/main/README.md"><img src="https://img.shields.io/badge/Language-English-27272a?style=for-the-badge&labelColor=18181b" alt="English"></a>
 </p>
 
